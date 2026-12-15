@@ -22,6 +22,14 @@ Connect
 
 • LinkedIn: https://www.linkedin.com/in/abhishek-raj-5a7a50175/
 
+### Verified Certifications & Digital Badges
+
+[![Credly Verified Badges](https://shields.io)](https://credly.com)
+[![Cisco NetAcad](https://shields.io)](https://credly.com)
+[![CCIE Security Track](https://shields.io)](https://github.com)
+
+- **View All Verified Vendor Badges:** [https://credly.com](https://credly.com)
+
 <!---
 xGOLSAWx/xGOLSAWx is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
