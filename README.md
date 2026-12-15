@@ -23,11 +23,6 @@ Connect
 • LinkedIn: https://www.linkedin.com/in/abhishek-raj-5a7a50175/
 
 ### Verified Certifications & Digital Badges
-
-### Verified Certifications & Digital Badges
-
-[![Credly Badge 1](https://shields.io)](https://credly.com)
-[![Credly Badge 2](https://shields.io)](https://credly.com)
 [![All Credly Credentials](https://shields.io)](https://credly.com)
 
 
